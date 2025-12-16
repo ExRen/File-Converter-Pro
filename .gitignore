@@ -1,0 +1,35 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+
+# Uploaded and converted files (temporary)
+web/uploads/*
+web/converted/*
+!web/uploads/.gitkeep
+!web/converted/.gitkeep
+
+# Test files
+*.test.*
+test_*.csv
+test_*.xlsx
+test_*.json
+test_*.db
+test_*.parquet
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
